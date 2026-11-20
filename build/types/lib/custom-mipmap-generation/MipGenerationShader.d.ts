@@ -4,7 +4,7 @@ export declare function clone(shader: ShaderMaterialParameters): {
     uniforms?: {
         [uniform: string]: import("three").IUniform<any>;
     } | undefined;
-    uniformsGroups?: import("three").UniformsGroup[] | undefined;
+    uniformsGroups?: import("three").UniformsGroup<import("three").UniformsGroupEventMap>[] | undefined;
     vertexShader?: string | undefined;
     fragmentShader?: string | undefined;
     linewidth?: number | undefined;

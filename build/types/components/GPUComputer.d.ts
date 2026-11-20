@@ -21,6 +21,6 @@ declare class GPUComputer extends Component {
     setVariableDependencies(variable: Variable, dependencies: Variable[] | null): void;
     init(): void;
     update(time: number): void;
-    getVariableRt(variable: Variable): THREE.Texture<unknown>;
+    getVariableRt(variable: Variable): THREE.Texture<unknown, THREE.TextureEventMap>;
 }
 export { GPUComputer };

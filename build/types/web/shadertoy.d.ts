@@ -18,14 +18,14 @@ declare class ShaderToyElement extends HTMLElement {
     get fragShader(): string;
     getTextureUniform(name: string): {
         [x: string]: {
-            value: import("three").VideoTexture<HTMLVideoElement> | import("three").CubeTexture<unknown> | import("three").Texture<HTMLImageElement>;
+            value: import("three").VideoTexture<HTMLVideoElement> | import("three").CubeTexture<unknown> | import("three").Texture<HTMLImageElement, import("three").TextureEventMap>;
         } | {
             value: import("three").Vector2;
         };
     };
     get uniforms(): {
         [x: string]: {
-            value: import("three").VideoTexture<HTMLVideoElement> | import("three").CubeTexture<unknown> | import("three").Texture<HTMLImageElement>;
+            value: import("three").VideoTexture<HTMLVideoElement> | import("three").CubeTexture<unknown> | import("three").Texture<HTMLImageElement, import("three").TextureEventMap>;
         } | {
             value: import("three").Vector2;
         };

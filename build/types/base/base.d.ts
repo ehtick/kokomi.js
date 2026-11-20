@@ -2,6 +2,7 @@ import * as THREE from "three";
 import { InteractionManager } from "three.interactive";
 import type { EffectComposer } from "three-stdlib";
 import { Animator, Clock, Physics, Resizer, IMouse, Keyboard } from "../components";
+import { ThreeRenderer } from "../types/core";
 export interface BaseConfig {
     hello: boolean;
     gl: THREE.WebGLRendererParameters;
@@ -16,10 +17,10 @@ export interface BaseConfig {
 declare class Base {
     camera: THREE.PerspectiveCamera | THREE.OrthographicCamera;
     scene: THREE.Scene;
-    renderer: THREE.WebGLRenderer;
+    renderer: ThreeRenderer;
     container: HTMLElement;
     animator: Animator;
-    interactionManager: InteractionManager;
+    interactionManager?: InteractionManager;
     composer: EffectComposer | null;
     clock: Clock;
     iMouse: IMouse;
